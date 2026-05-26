@@ -1,0 +1,6 @@
+interface:
+  display_name: "投放素材分析Agent"
+  short_description: "按数据漏斗定位问题并路由素材专项分析"
+  default_prompt: "Use $ad-creative-analysis-agent to analyze paid creative funnel data, request complete note information, route to the right audit skills, and produce optimization actions."
+policy:
+  allow_implicit_invocation: true

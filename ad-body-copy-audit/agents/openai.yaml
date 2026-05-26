@@ -1,0 +1,6 @@
+interface:
+  display_name: "投放正文分析"
+  short_description: "评估投放正文的进线、开口与留资能力"
+  default_prompt: "Use $ad-body-copy-audit to evaluate paid acquisition body copy for lead inquiry, opening, and form submission quality."
+policy:
+  allow_implicit_invocation: true

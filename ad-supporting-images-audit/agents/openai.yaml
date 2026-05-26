@@ -1,0 +1,6 @@
+interface:
+  display_name: "投放组图分析"
+  short_description: "评估非封面图片的信任证据链与咨询辅助能力"
+  default_prompt: "Use $ad-supporting-images-audit to evaluate non-cover images for trust building, decision support, and inquiry conversion."
+policy:
+  allow_implicit_invocation: true

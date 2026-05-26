@@ -1,0 +1,6 @@
+interface:
+  display_name: "投放封面标题审查"
+  short_description: "评估投放素材封面与标题的客资效率"
+  default_prompt: "Use $ad-cover-title-audit to evaluate a paid acquisition cover and title for user relevance, click intent, and lead quality."
+policy:
+  allow_implicit_invocation: true
